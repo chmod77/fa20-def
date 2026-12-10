@@ -1051,22 +1051,22 @@
         <scaling units="raw" expression="x" to_byte="x" format="0" fineincrement="1" coarseincrement="1" storagetype="uint8" endian="big" />
       </table>
     </table>
-    <table type="3D" name="Unidentified 16x16 @0x00CE58 [D02DA80]" category="Independent research - raw layouts" storageaddress="CE58" storagetype="uint8" endian="big" locked="true" userlevel="1" description="NOT A VERIFIED TUNING CALIBRATION. Function and physical units unresolved. Descriptor(s): 0x2DA80. Lookup(s): 0x138984. ROM SHA256 26fe97c8242409ec328aad7e6336b3cba735edcc861073c17384be82985e3548. See evidence/calibrations.json. Synthetic emulation verifies node addressing, not physical meaning or live ECU operation." sizex="16" sizey="16">
+    <table type="3D" name="Knock Feedback Range (DAM low)" category="Knock control (code-traced)" storageaddress="CE58" storagetype="uint8" endian="big" locked="true" userlevel="1" description="Feedback range 0xFFFF04BA = DAM*A + (1-DAM)*B (0xA2F20); this is B. Blend factor 0xFFFF0E90, very likely DAM (inferred). 0 = no feedback correction (light load). Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md. Original layout note: NOT A VERIFIED TUNING CALIBRATION. Function and physical units unresolved. Descriptor(s): 0x2DA80. Lookup(s): 0x138984. ROM SHA256 26fe97c8242409ec328aad7e6336b3cba735edcc861073c17384be82985e3548. See evidence/calibrations.json. Synthetic emulation verifies node addressing, not physical meaning or live ECU operation." sizex="16" sizey="16">
       <scaling units="raw" expression="x" to_byte="x" format="0" fineincrement="1" coarseincrement="1" storagetype="uint8" endian="big" />
-      <table type="Y Axis" name="Unidentified input 1" storageaddress="CDF8" elements="16" storagetype="uint16" endian="big" locked="true">
-        <scaling units="raw" expression="x" to_byte="x" format="0" fineincrement="1" coarseincrement="1" storagetype="uint16" endian="big" />
+      <table type="Y Axis" name="Engine Speed (inferred)" storageaddress="CDF8" elements="16" storagetype="uint16" endian="big" locked="true">
+        <scaling units="rpm (inferred)" expression="x/256*50" to_byte="x*256/50" format="0" fineincrement="1" coarseincrement="1" storagetype="uint16" endian="big" />
       </table>
-      <table type="X Axis" name="Unidentified input 2" storageaddress="CE18" elements="16" storagetype="uint16" endian="big" locked="true">
-        <scaling units="raw" expression="x" to_byte="x" format="0" fineincrement="1" coarseincrement="1" storagetype="uint16" endian="big" />
+      <table type="X Axis" name="Load index (inferred)" storageaddress="CE18" elements="16" storagetype="uint16" endian="big" locked="true">
+        <scaling units="load index (inferred: tracks MAP)" expression="x/256" to_byte="x*256" format="0.0" fineincrement="1" coarseincrement="1" storagetype="uint16" endian="big" />
       </table>
     </table>
-    <table type="3D" name="Unidentified 16x16 @0x00CF58 [D02DA94]" category="Independent research - raw layouts" storageaddress="CF58" storagetype="uint8" endian="big" locked="true" userlevel="1" description="NOT A VERIFIED TUNING CALIBRATION. Function and physical units unresolved. Descriptor(s): 0x2DA94. Lookup(s): 0x138984. ROM SHA256 26fe97c8242409ec328aad7e6336b3cba735edcc861073c17384be82985e3548. See evidence/calibrations.json. Synthetic emulation verifies node addressing, not physical meaning or live ECU operation." sizex="16" sizey="16">
+    <table type="3D" name="Knock Feedback Range (DAM high)" category="Knock control (code-traced)" storageaddress="CF58" storagetype="uint8" endian="big" locked="true" userlevel="1" description="Feedback range 0xFFFF04BA = DAM*A + (1-DAM)*B (0xA2F20); this is A. Blend factor 0xFFFF0E90, very likely DAM (inferred). Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md. Original layout note: NOT A VERIFIED TUNING CALIBRATION. Function and physical units unresolved. Descriptor(s): 0x2DA94. Lookup(s): 0x138984. ROM SHA256 26fe97c8242409ec328aad7e6336b3cba735edcc861073c17384be82985e3548. See evidence/calibrations.json. Synthetic emulation verifies node addressing, not physical meaning or live ECU operation." sizex="16" sizey="16">
       <scaling units="raw" expression="x" to_byte="x" format="0" fineincrement="1" coarseincrement="1" storagetype="uint8" endian="big" />
-      <table type="Y Axis" name="Unidentified input 1" storageaddress="CE38" elements="16" storagetype="uint16" endian="big" locked="true">
-        <scaling units="raw" expression="x" to_byte="x" format="0" fineincrement="1" coarseincrement="1" storagetype="uint16" endian="big" />
+      <table type="Y Axis" name="Engine Speed (inferred)" storageaddress="CE38" elements="16" storagetype="uint16" endian="big" locked="true">
+        <scaling units="rpm (inferred)" expression="x/256*50" to_byte="x*256/50" format="0" fineincrement="1" coarseincrement="1" storagetype="uint16" endian="big" />
       </table>
-      <table type="X Axis" name="Unidentified input 2" storageaddress="CE18" elements="16" storagetype="uint16" endian="big" locked="true">
-        <scaling units="raw" expression="x" to_byte="x" format="0" fineincrement="1" coarseincrement="1" storagetype="uint16" endian="big" />
+      <table type="X Axis" name="Load index (inferred)" storageaddress="CE18" elements="16" storagetype="uint16" endian="big" locked="true">
+        <scaling units="load index (inferred: tracks MAP)" expression="x/256" to_byte="x*256" format="0.0" fineincrement="1" coarseincrement="1" storagetype="uint16" endian="big" />
       </table>
     </table>
     <table type="2D" name="Unidentified 35 @0x00D0FE [D02DAE4]" category="Independent research - raw layouts" storageaddress="D0FE" storagetype="uint16" endian="big" locked="true" userlevel="1" description="NOT A VERIFIED TUNING CALIBRATION. Function and physical units unresolved. Descriptor(s): 0x2DAE4. Lookup(s): 0x133E10. ROM SHA256 26fe97c8242409ec328aad7e6336b3cba735edcc861073c17384be82985e3548. See evidence/calibrations.json. Synthetic emulation verifies node addressing, not physical meaning or live ECU operation." sizey="35">
@@ -2764,9 +2764,9 @@
         <scaling units="raw" expression="x" to_byte="x" format="0" fineincrement="1" coarseincrement="1" storagetype="uint8" endian="big" />
       </table>
     </table>
-    <table type="2D" name="Unidentified 35 @0x014B0A [D02DAD8]" category="Independent research - raw layouts" storageaddress="14B0A" storagetype="uint8" endian="big" locked="true" userlevel="1" description="NOT A VERIFIED TUNING CALIBRATION. Function and physical units unresolved. Descriptor(s): 0x2DAD8. Lookup(s): 0x133B38. ROM SHA256 26fe97c8242409ec328aad7e6336b3cba735edcc861073c17384be82985e3548. See evidence/calibrations.json. Synthetic emulation verifies node addressing, not physical meaning or live ECU operation." sizey="35">
+    <table type="2D" name="Knock No-Recovery Zone Flag" category="Knock control (code-traced)" storageaddress="14B0A" storagetype="uint8" endian="big" locked="true" userlevel="1" description="1 = feedback knock correction may not recover in this zone (flag -&gt; 0xFFFF04BD -&gt; blocks states 4-7 in 0x9EA38). Index = rpm column*5 + load row of the 0xA3118 grid (rpm edges 2100/3000/3400/3800/4300/8000, load 110/130/150/170). Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md. Original layout note: NOT A VERIFIED TUNING CALIBRATION. Function and physical units unresolved. Descriptor(s): 0x2DAD8. Lookup(s): 0x133B38. ROM SHA256 26fe97c8242409ec328aad7e6336b3cba735edcc861073c17384be82985e3548. See evidence/calibrations.json. Synthetic emulation verifies node addressing, not physical meaning or live ECU operation." sizey="35">
       <scaling units="raw" expression="x" to_byte="x" format="0" fineincrement="1" coarseincrement="1" storagetype="uint8" endian="big" />
-      <table type="Y Axis" name="Unidentified input 1" storageaddress="14B2D" elements="35" storagetype="uint8" endian="big" locked="true">
+      <table type="Y Axis" name="Zone index (rpm col*5 + load row)" storageaddress="14B2D" elements="35" storagetype="uint8" endian="big" locked="true">
         <scaling units="raw" expression="x" to_byte="x" format="0" fineincrement="1" coarseincrement="1" storagetype="uint8" endian="big" />
       </table>
     </table>
@@ -7308,6 +7308,363 @@
       <table type="Y Axis" name="Unidentified input 1" storageaddress="2A236" elements="16" storagetype="uint16" endian="big" locked="true">
         <scaling units="raw" expression="x" to_byte="x" format="0" fineincrement="1" coarseincrement="1" storagetype="uint16" endian="big" />
       </table>
+    </table>
+    <table type="2D" name="Knock Threshold Cyl 1" category="Knock control (code-traced)" storageaddress="CBCE" storagetype="uint16" endian="big" locked="true" userlevel="1" description="Per-cylinder knock threshold. Knock is declared when intensity 0xFFFF1620[cyl] exceeds this (0xA4000, via 0xA33A4 -&gt; 0xFFFF162C). Indexed by band byte 0xFFFF2A04 (probably an rpm band, edges unresolved). Units: signal/background ratio x256 (inferred from 0xA2430 math). Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md." sizey="16">
+      <scaling units="ratio" expression="x/256" to_byte="x*256" format="0.00" fineincrement="1" coarseincrement="1" storagetype="uint16" endian="big" />
+      <table type="Static Y Axis" name="Index" sizey="16">
+        <data>0</data>
+        <data>1</data>
+        <data>2</data>
+        <data>3</data>
+        <data>4</data>
+        <data>5</data>
+        <data>6</data>
+        <data>7</data>
+        <data>8</data>
+        <data>9</data>
+        <data>10</data>
+        <data>11</data>
+        <data>12</data>
+        <data>13</data>
+        <data>14</data>
+        <data>15</data>
+      </table>
+    </table>
+    <table type="2D" name="Knock Threshold Cyl 2" category="Knock control (code-traced)" storageaddress="CBEE" storagetype="uint16" endian="big" locked="true" userlevel="1" description="Per-cylinder knock threshold. Knock is declared when intensity 0xFFFF1620[cyl] exceeds this (0xA4000, via 0xA33A4 -&gt; 0xFFFF162C). Indexed by band byte 0xFFFF2A04 (probably an rpm band, edges unresolved). Units: signal/background ratio x256 (inferred from 0xA2430 math). Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md." sizey="16">
+      <scaling units="ratio" expression="x/256" to_byte="x*256" format="0.00" fineincrement="1" coarseincrement="1" storagetype="uint16" endian="big" />
+      <table type="Static Y Axis" name="Index" sizey="16">
+        <data>0</data>
+        <data>1</data>
+        <data>2</data>
+        <data>3</data>
+        <data>4</data>
+        <data>5</data>
+        <data>6</data>
+        <data>7</data>
+        <data>8</data>
+        <data>9</data>
+        <data>10</data>
+        <data>11</data>
+        <data>12</data>
+        <data>13</data>
+        <data>14</data>
+        <data>15</data>
+      </table>
+    </table>
+    <table type="2D" name="Knock Threshold Cyl 3" category="Knock control (code-traced)" storageaddress="CC0E" storagetype="uint16" endian="big" locked="true" userlevel="1" description="Per-cylinder knock threshold. Knock is declared when intensity 0xFFFF1620[cyl] exceeds this (0xA4000, via 0xA33A4 -&gt; 0xFFFF162C). Indexed by band byte 0xFFFF2A04 (probably an rpm band, edges unresolved). Units: signal/background ratio x256 (inferred from 0xA2430 math). Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md." sizey="16">
+      <scaling units="ratio" expression="x/256" to_byte="x*256" format="0.00" fineincrement="1" coarseincrement="1" storagetype="uint16" endian="big" />
+      <table type="Static Y Axis" name="Index" sizey="16">
+        <data>0</data>
+        <data>1</data>
+        <data>2</data>
+        <data>3</data>
+        <data>4</data>
+        <data>5</data>
+        <data>6</data>
+        <data>7</data>
+        <data>8</data>
+        <data>9</data>
+        <data>10</data>
+        <data>11</data>
+        <data>12</data>
+        <data>13</data>
+        <data>14</data>
+        <data>15</data>
+      </table>
+    </table>
+    <table type="2D" name="Knock Threshold Cyl 4" category="Knock control (code-traced)" storageaddress="CC2E" storagetype="uint16" endian="big" locked="true" userlevel="1" description="Per-cylinder knock threshold. Knock is declared when intensity 0xFFFF1620[cyl] exceeds this (0xA4000, via 0xA33A4 -&gt; 0xFFFF162C). Indexed by band byte 0xFFFF2A04 (probably an rpm band, edges unresolved). Units: signal/background ratio x256 (inferred from 0xA2430 math). Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md." sizey="16">
+      <scaling units="ratio" expression="x/256" to_byte="x*256" format="0.00" fineincrement="1" coarseincrement="1" storagetype="uint16" endian="big" />
+      <table type="Static Y Axis" name="Index" sizey="16">
+        <data>0</data>
+        <data>1</data>
+        <data>2</data>
+        <data>3</data>
+        <data>4</data>
+        <data>5</data>
+        <data>6</data>
+        <data>7</data>
+        <data>8</data>
+        <data>9</data>
+        <data>10</data>
+        <data>11</data>
+        <data>12</data>
+        <data>13</data>
+        <data>14</data>
+        <data>15</data>
+      </table>
+    </table>
+    <table type="2D" name="Knock Sensor Gain Cyl 1" category="Knock control (code-traced)" storageaddress="14AAF" storagetype="uint8" endian="big" locked="true" userlevel="1" description="Per-cylinder intensity divisor (0xA2430): intensity = (X&lt;&lt;13)/(gain*ref). 32 = neutral; higher = less sensitive. Indexed by band (edges unresolved). Capped by 0x14AEF. Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md." sizey="16">
+      <scaling units="x neutral" expression="x/32" to_byte="x*32" format="0.00" fineincrement="1" coarseincrement="1" storagetype="uint8" endian="big" />
+      <table type="Static Y Axis" name="Index" sizey="16">
+        <data>0</data>
+        <data>1</data>
+        <data>2</data>
+        <data>3</data>
+        <data>4</data>
+        <data>5</data>
+        <data>6</data>
+        <data>7</data>
+        <data>8</data>
+        <data>9</data>
+        <data>10</data>
+        <data>11</data>
+        <data>12</data>
+        <data>13</data>
+        <data>14</data>
+        <data>15</data>
+      </table>
+    </table>
+    <table type="2D" name="Knock Sensor Gain Cyl 2" category="Knock control (code-traced)" storageaddress="14ABF" storagetype="uint8" endian="big" locked="true" userlevel="1" description="Per-cylinder intensity divisor (0xA2430): intensity = (X&lt;&lt;13)/(gain*ref). 32 = neutral; higher = less sensitive. Indexed by band (edges unresolved). Capped by 0x14AEF. Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md." sizey="16">
+      <scaling units="x neutral" expression="x/32" to_byte="x*32" format="0.00" fineincrement="1" coarseincrement="1" storagetype="uint8" endian="big" />
+      <table type="Static Y Axis" name="Index" sizey="16">
+        <data>0</data>
+        <data>1</data>
+        <data>2</data>
+        <data>3</data>
+        <data>4</data>
+        <data>5</data>
+        <data>6</data>
+        <data>7</data>
+        <data>8</data>
+        <data>9</data>
+        <data>10</data>
+        <data>11</data>
+        <data>12</data>
+        <data>13</data>
+        <data>14</data>
+        <data>15</data>
+      </table>
+    </table>
+    <table type="2D" name="Knock Sensor Gain Cyl 3" category="Knock control (code-traced)" storageaddress="14ACF" storagetype="uint8" endian="big" locked="true" userlevel="1" description="Per-cylinder intensity divisor (0xA2430): intensity = (X&lt;&lt;13)/(gain*ref). 32 = neutral; higher = less sensitive. Indexed by band (edges unresolved). Capped by 0x14AEF. Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md." sizey="16">
+      <scaling units="x neutral" expression="x/32" to_byte="x*32" format="0.00" fineincrement="1" coarseincrement="1" storagetype="uint8" endian="big" />
+      <table type="Static Y Axis" name="Index" sizey="16">
+        <data>0</data>
+        <data>1</data>
+        <data>2</data>
+        <data>3</data>
+        <data>4</data>
+        <data>5</data>
+        <data>6</data>
+        <data>7</data>
+        <data>8</data>
+        <data>9</data>
+        <data>10</data>
+        <data>11</data>
+        <data>12</data>
+        <data>13</data>
+        <data>14</data>
+        <data>15</data>
+      </table>
+    </table>
+    <table type="2D" name="Knock Sensor Gain Cyl 4" category="Knock control (code-traced)" storageaddress="14ADF" storagetype="uint8" endian="big" locked="true" userlevel="1" description="Per-cylinder intensity divisor (0xA2430): intensity = (X&lt;&lt;13)/(gain*ref). 32 = neutral; higher = less sensitive. Indexed by band (edges unresolved). Capped by 0x14AEF. Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md." sizey="16">
+      <scaling units="x neutral" expression="x/32" to_byte="x*32" format="0.00" fineincrement="1" coarseincrement="1" storagetype="uint8" endian="big" />
+      <table type="Static Y Axis" name="Index" sizey="16">
+        <data>0</data>
+        <data>1</data>
+        <data>2</data>
+        <data>3</data>
+        <data>4</data>
+        <data>5</data>
+        <data>6</data>
+        <data>7</data>
+        <data>8</data>
+        <data>9</data>
+        <data>10</data>
+        <data>11</data>
+        <data>12</data>
+        <data>13</data>
+        <data>14</data>
+        <data>15</data>
+      </table>
+    </table>
+    <table type="1D" name="Knock Sensor Gain Cap" category="Knock control (code-traced)" storageaddress="14AEF" storagetype="uint8" endian="big" locked="true" userlevel="1" description="Upper cap applied to the per-cylinder gain (0xA2430). Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md.">
+      <scaling units="raw" expression="x" to_byte="x" format="0" fineincrement="1" coarseincrement="1" storagetype="uint8" endian="big" />
+    </table>
+    <table type="2D" name="Knock Threshold Secondary Cyl 1" category="Knock control (code-traced)" storageaddress="D05A" storagetype="uint16" endian="big" locked="true" userlevel="1" description="Secondary detector threshold (0xA3AC8 via 0xA33F0 -&gt; 0xFFFF1634, sets 0xFFFF04B3 bit6). All 0xFFFF in this ROM = detector disabled. Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md." sizey="16">
+      <scaling units="ratio" expression="x/256" to_byte="x*256" format="0.00" fineincrement="1" coarseincrement="1" storagetype="uint16" endian="big" />
+      <table type="Static Y Axis" name="Index" sizey="16">
+        <data>0</data>
+        <data>1</data>
+        <data>2</data>
+        <data>3</data>
+        <data>4</data>
+        <data>5</data>
+        <data>6</data>
+        <data>7</data>
+        <data>8</data>
+        <data>9</data>
+        <data>10</data>
+        <data>11</data>
+        <data>12</data>
+        <data>13</data>
+        <data>14</data>
+        <data>15</data>
+      </table>
+    </table>
+    <table type="2D" name="Knock Threshold Secondary Cyl 2" category="Knock control (code-traced)" storageaddress="D07A" storagetype="uint16" endian="big" locked="true" userlevel="1" description="Secondary detector threshold (0xA3AC8 via 0xA33F0 -&gt; 0xFFFF1634, sets 0xFFFF04B3 bit6). All 0xFFFF in this ROM = detector disabled. Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md." sizey="16">
+      <scaling units="ratio" expression="x/256" to_byte="x*256" format="0.00" fineincrement="1" coarseincrement="1" storagetype="uint16" endian="big" />
+      <table type="Static Y Axis" name="Index" sizey="16">
+        <data>0</data>
+        <data>1</data>
+        <data>2</data>
+        <data>3</data>
+        <data>4</data>
+        <data>5</data>
+        <data>6</data>
+        <data>7</data>
+        <data>8</data>
+        <data>9</data>
+        <data>10</data>
+        <data>11</data>
+        <data>12</data>
+        <data>13</data>
+        <data>14</data>
+        <data>15</data>
+      </table>
+    </table>
+    <table type="2D" name="Knock Threshold Secondary Cyl 3" category="Knock control (code-traced)" storageaddress="D09A" storagetype="uint16" endian="big" locked="true" userlevel="1" description="Secondary detector threshold (0xA3AC8 via 0xA33F0 -&gt; 0xFFFF1634, sets 0xFFFF04B3 bit6). All 0xFFFF in this ROM = detector disabled. Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md." sizey="16">
+      <scaling units="ratio" expression="x/256" to_byte="x*256" format="0.00" fineincrement="1" coarseincrement="1" storagetype="uint16" endian="big" />
+      <table type="Static Y Axis" name="Index" sizey="16">
+        <data>0</data>
+        <data>1</data>
+        <data>2</data>
+        <data>3</data>
+        <data>4</data>
+        <data>5</data>
+        <data>6</data>
+        <data>7</data>
+        <data>8</data>
+        <data>9</data>
+        <data>10</data>
+        <data>11</data>
+        <data>12</data>
+        <data>13</data>
+        <data>14</data>
+        <data>15</data>
+      </table>
+    </table>
+    <table type="2D" name="Knock Threshold Secondary Cyl 4" category="Knock control (code-traced)" storageaddress="D0BA" storagetype="uint16" endian="big" locked="true" userlevel="1" description="Secondary detector threshold (0xA3AC8 via 0xA33F0 -&gt; 0xFFFF1634, sets 0xFFFF04B3 bit6). All 0xFFFF in this ROM = detector disabled. Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md." sizey="16">
+      <scaling units="ratio" expression="x/256" to_byte="x*256" format="0.00" fineincrement="1" coarseincrement="1" storagetype="uint16" endian="big" />
+      <table type="Static Y Axis" name="Index" sizey="16">
+        <data>0</data>
+        <data>1</data>
+        <data>2</data>
+        <data>3</data>
+        <data>4</data>
+        <data>5</data>
+        <data>6</data>
+        <data>7</data>
+        <data>8</data>
+        <data>9</data>
+        <data>10</data>
+        <data>11</data>
+        <data>12</data>
+        <data>13</data>
+        <data>14</data>
+        <data>15</data>
+      </table>
+    </table>
+    <table type="1D" name="Knock Secondary Condition Limit" category="Knock control (code-traced)" storageaddress="CC4E" storagetype="uint16" endian="big" locked="true" userlevel="1" description="Second condition in 0xA4000 (0xFFFF2A06[cyl] &gt;= this also flags knock). 65535 = effectively off. Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md.">
+      <scaling units="raw" expression="x" to_byte="x" format="0" fineincrement="1" coarseincrement="1" storagetype="uint16" endian="big" />
+    </table>
+    <table type="2D" name="Knock Intensity Parameters (unresolved)" category="Knock control (code-traced)" storageaddress="CBC0" storagetype="uint8" endian="big" locked="true" userlevel="1" description="Parameter block read by 0xA2430. [12] caps a counter (&lt;=5). Roles of the other bytes unresolved. Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md." sizey="16">
+      <scaling units="raw" expression="x" to_byte="x" format="0" fineincrement="1" coarseincrement="1" storagetype="uint8" endian="big" />
+      <table type="Static Y Axis" name="Index" sizey="16">
+        <data>0</data>
+        <data>1</data>
+        <data>2</data>
+        <data>3</data>
+        <data>4</data>
+        <data>5</data>
+        <data>6</data>
+        <data>7</data>
+        <data>8</data>
+        <data>9</data>
+        <data>10</data>
+        <data>11</data>
+        <data>12</data>
+        <data>13</data>
+        <data>14</data>
+        <data>15</data>
+      </table>
+    </table>
+    <table type="2D" name="Knock Feedback Step" category="Knock control (code-traced)" storageaddress="CDA0" storagetype="int16" endian="big" locked="true" userlevel="1" description="Per-event feedback correction step (0x9E6CE): [0] subtracted in states 9-11, [1] in state 8, [2] added in recovery states 5-7. Matches logged -1.406 / +0.352 deg steps. Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md." sizey="3">
+      <scaling units="deg (inferred)" expression="x/256*0.3515625" to_byte="x*256/0.3515625" format="0.000" fineincrement="1" coarseincrement="1" storagetype="int16" endian="big" />
+      <table type="Static Y Axis" name="Index" sizey="3">
+        <data>Retard (heavy)</data>
+        <data>Retard</data>
+        <data>Recovery</data>
+      </table>
+    </table>
+    <table type="1D" name="Knock Feedback Retard Limit" category="Knock control (code-traced)" storageaddress="CDA6" storagetype="int8" endian="big" locked="true" userlevel="1" description="Hard lower clamp on the per-zone feedback value (0x9E68C). Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md.">
+      <scaling units="deg (inferred)" expression="x*0.3515625" to_byte="x/0.3515625" format="0.00" fineincrement="1" coarseincrement="1" storagetype="int8" endian="big" />
+    </table>
+    <table type="1D" name="Knock Feedback Advance Limit" category="Knock control (code-traced)" storageaddress="CDA7" storagetype="int8" endian="big" locked="true" userlevel="1" description="Hard upper clamp on the per-zone feedback value (0x9E68C). Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md.">
+      <scaling units="deg (inferred)" expression="x*0.3515625" to_byte="x/0.3515625" format="0.00" fineincrement="1" coarseincrement="1" storagetype="int8" endian="big" />
+    </table>
+    <table type="1D" name="Knock Feedback Minimum Range" category="Knock control (code-traced)" storageaddress="CDA8" storagetype="uint8" endian="big" locked="true" userlevel="1" description="Retard states require range 0xFFFF04BA &gt;= this (0x9EA38). Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md.">
+      <scaling units="raw" expression="x" to_byte="x" format="0" fineincrement="1" coarseincrement="1" storagetype="uint8" endian="big" />
+    </table>
+    <table type="1D" name="Knock Feedback Recovery Delay" category="Knock control (code-traced)" storageaddress="CDAA" storagetype="uint16" endian="big" locked="true" userlevel="1" description="Knock-free count 0xFFFF0C36 must reach this before each recovery step (0x9EA38). Logged recovery was ~1 step/s, so ~10 ms per count (inferred). Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md.">
+      <scaling units="counts" expression="x" to_byte="x" format="0" fineincrement="1" coarseincrement="1" storagetype="uint16" endian="big" />
+    </table>
+    <table type="1D" name="Knock Feedback Range Split" category="Knock control (code-traced)" storageaddress="CDF6" storagetype="uint8" endian="big" locked="true" userlevel="1" description="Splits range 0xFFFF04BA into advance (16-x)/16 and retard x/16 portions for the recovery ceiling and state choice (0x9EA38/0x9E6CE); copied to 0xFFFF3669 by 0x9FA10. Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md.">
+      <scaling units="/16" expression="x" to_byte="x" format="0" fineincrement="1" coarseincrement="1" storagetype="uint8" endian="big" />
+    </table>
+    <table type="1D" name="Knock Feedback Output Filter Rate" category="Knock control (code-traced)" storageaddress="D058" storagetype="uint8" endian="big" locked="true" userlevel="1" description="Rate for the filter between the per-zone value 0xFFFF0C1A and logged FBK 0xFFFF04BB (0xA304C). Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md.">
+      <scaling units="raw" expression="x" to_byte="x" format="0" fineincrement="1" coarseincrement="1" storagetype="uint8" endian="big" />
+    </table>
+    <table type="2D" name="Knock Feedback Zone Load Breakpoints" category="Knock control (code-traced)" storageaddress="CDAC" storagetype="uint16" endian="big" locked="true" userlevel="1" description="Load breakpoints of the 35-cell feedback storage grid (0x9EC30, input 0xFFFF09B4). Cell = rpm column*5 + load row. Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md." sizey="4">
+      <scaling units="load index (inferred: tracks MAP)" expression="x/256" to_byte="x*256" format="0.0" fineincrement="1" coarseincrement="1" storagetype="uint16" endian="big" />
+      <table type="Static Y Axis" name="Index" sizey="4">
+        <data>1</data>
+        <data>2</data>
+        <data>3</data>
+        <data>4</data>
+      </table>
+    </table>
+    <table type="1D" name="Knock Feedback Zone Load Hysteresis" category="Knock control (code-traced)" storageaddress="CDB4" storagetype="uint16" endian="big" locked="true" userlevel="1" description="Hysteresis for the load breakpoints (0x9EC30). Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md.">
+      <scaling units="load index (inferred: tracks MAP)" expression="x/256" to_byte="x*256" format="0.00" fineincrement="1" coarseincrement="1" storagetype="uint16" endian="big" />
+    </table>
+    <table type="2D" name="Knock Feedback Zone RPM Breakpoints" category="Knock control (code-traced)" storageaddress="CDB6" storagetype="uint16" endian="big" locked="true" userlevel="1" description="RPM breakpoints of the 35-cell feedback storage grid (0x9EC30, input 0xFFFF2ADA). Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md." sizey="6">
+      <scaling units="rpm (inferred)" expression="x/256*50" to_byte="x*256/50" format="0" fineincrement="1" coarseincrement="1" storagetype="uint16" endian="big" />
+      <table type="Static Y Axis" name="Index" sizey="6">
+        <data>1</data>
+        <data>2</data>
+        <data>3</data>
+        <data>4</data>
+        <data>5</data>
+        <data>6</data>
+      </table>
+    </table>
+    <table type="1D" name="Knock Feedback Zone RPM Hysteresis" category="Knock control (code-traced)" storageaddress="CDC2" storagetype="uint16" endian="big" locked="true" userlevel="1" description="Hysteresis for the rpm breakpoints (0x9EC30). Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md.">
+      <scaling units="rpm (inferred)" expression="x/256*50" to_byte="x*256/50" format="0" fineincrement="1" coarseincrement="1" storagetype="uint16" endian="big" />
+    </table>
+    <table type="2D" name="Knock No-Recovery Zone Load Breakpoints" category="Knock control (code-traced)" storageaddress="14AF2" storagetype="uint16" endian="big" locked="true" userlevel="1" description="Load breakpoints of the 7x5 zone grid used for the no-recovery flag (0xA3118, input 0xFFFF09B4). Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md." sizey="4">
+      <scaling units="load index (inferred: tracks MAP)" expression="x/256" to_byte="x*256" format="0.0" fineincrement="1" coarseincrement="1" storagetype="uint16" endian="big" />
+      <table type="Static Y Axis" name="Index" sizey="4">
+        <data>1</data>
+        <data>2</data>
+        <data>3</data>
+        <data>4</data>
+      </table>
+    </table>
+    <table type="1D" name="Knock No-Recovery Zone Load Hysteresis" category="Knock control (code-traced)" storageaddress="14AFA" storagetype="uint16" endian="big" locked="true" userlevel="1" description="Hysteresis (0xA3118). Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md.">
+      <scaling units="load index (inferred: tracks MAP)" expression="x/256" to_byte="x*256" format="0.00" fineincrement="1" coarseincrement="1" storagetype="uint16" endian="big" />
+    </table>
+    <table type="2D" name="Knock No-Recovery Zone RPM Breakpoints" category="Knock control (code-traced)" storageaddress="14AFC" storagetype="uint16" endian="big" locked="true" userlevel="1" description="RPM breakpoints of the 7x5 zone grid (0xA3118, input 0xFFFF2ADA). Confirmed against logged zone changes at 2100 rpm. Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md." sizey="6">
+      <scaling units="rpm (inferred)" expression="x/256*50" to_byte="x*256/50" format="0" fineincrement="1" coarseincrement="1" storagetype="uint16" endian="big" />
+      <table type="Static Y Axis" name="Index" sizey="6">
+        <data>1</data>
+        <data>2</data>
+        <data>3</data>
+        <data>4</data>
+        <data>5</data>
+        <data>6</data>
+      </table>
+    </table>
+    <table type="1D" name="Knock No-Recovery Zone RPM Hysteresis" category="Knock control (code-traced)" storageaddress="14B08" storagetype="uint16" endian="big" locked="true" userlevel="1" description="Hysteresis (0xA3118). Evidence: analysis/lf6a400j-independent/KNOCK_ZONE_TRACE.md.">
+      <scaling units="rpm (inferred)" expression="x/256*50" to_byte="x*256/50" format="0" fineincrement="1" coarseincrement="1" storagetype="uint16" endian="big" />
     </table>
   </rom>
 </roms>

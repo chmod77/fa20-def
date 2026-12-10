@@ -32,7 +32,7 @@ public class VerifyRomRaider {
     Table x=t3.getXAxis(),y=t3.getYAxis();for(int i=0;i<x.getDataSize();i++)check(x,x.getData()[i],b,i);for(int i=0;i<y.getDataSize();i++)check(y,y.getData()[i],b,i);
    }else {
     for(int i=0;i<t.getDataSize();i++)check(t,t.getData()[i],b,i);
-    Table ax=((Table2D)t).getAxis();for(int i=0;i<ax.getDataSize();i++)check(ax,ax.getData()[i],b,i);
+    if(t instanceof Table2D) {Table ax=((Table2D)t).getAxis();if(!ax.isStaticDataTable())for(int i=0;i<ax.getDataSize();i++)check(ax,ax.getData()[i],b,i);}
    }
    tables++;
   }

@@ -347,3 +347,14 @@ Target ROM: `roms/LF6A401A_T893ESJ92045C7207-20261024-072556.bin` (the car). Cod
 3. Fuel injection (0x940E8; injector pulse width FFFF2B4E is SSM 0x20, ms = x·0.0032). Trace fuel mass to pulse width, including injector scaling and the fuel pressure target.
 4. AVCS targets (intake: FFFF0DFC actual; exhaust: FFFEF2B8 actual), throttle target (FFFF0AF4), idle (0xA8230).
 5. Knock: FFFF04AD enters total timing as ×180/256 (360/1024 deg units). Find the feedback/learning tables in 0x9BDF4.
+## 2026-12-11: knock control traced
+
+- Overlay script: `scripts/add_knock_tables.py`. Run it after `build_research_definition.py`, which regenerates the XML. Evidence is in `KNOCK_ZONE_TRACE.md`.
+- 30 new locked tables plus 3 renamed (0x14B0A, 0xCE58, 0xCF58), in category "Knock control (code-traced)". Both XMLs now hold 1,074 tables.
+- Table roles are proven from code flow. Physical units that rest only on scale fits or log cross-checks are labelled "(inferred)".
+  - The rpm scale (x*25/128) matches the verified Engine Speed conversion. The identity of signal 0xFFFF2ADA / 0xFFFF2994 is still inferred.
+- `VerifyRomRaider` now accepts 1D tables and static axes. Both definitions PASS: 83,350 cells, 112 RPM entries.
+- Next:
+  - Find where the knock sensor's raw samples come from (the ADC/DSP feeding 0xA2430).
+  - Find the edges of the 0xFFFF2A04 band index.
+  - Find the anchor for 0xFFFF09B4 and DAM 0xFFFF0E90.
