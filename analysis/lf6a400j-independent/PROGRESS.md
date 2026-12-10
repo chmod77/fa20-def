@@ -25,3 +25,15 @@ Ghidra project: `ghidra/lf6a400j` (LF6A400J image; same code). Lookup-routine pr
 ## Next
 - Unnamed high-frequency variables: `FFFEEEDE`, `FFFF03A0` (byte, 0..110), `FFFF299C` (byte), `FFFF2996` (byte), `FFFEEEE2`, `FFFF09B4`, `FFFF03AC` (gear 1..5?), `FFFEE290`, `FFFF0BFE`, `FFFF0554`, `FFFEF52E`. Trace their writers.
 - Output tracing.
+
+## 2026-12-11: knock control traced
+
+- Overlay script: `scripts/add_knock_tables.py`. Run it after `build_research_definition.py`, which regenerates the XML. Evidence is in `KNOCK_ZONE_TRACE.md`.
+- 30 new locked tables plus 3 renamed (0x14B0A, 0xCE58, 0xCF58), in category "Knock control (code-traced)". Both XMLs now hold 1,074 tables.
+- Table roles are proven from code flow. Physical units that rest only on scale fits or log cross-checks are labelled "(inferred)".
+  - The rpm scale (x*25/128) matches the verified Engine Speed conversion. The identity of signal 0xFFFF2ADA / 0xFFFF2994 is still inferred.
+- `VerifyRomRaider` now accepts 1D tables and static axes. Both definitions PASS: 83,350 cells, 112 RPM entries.
+- Next:
+  - Find where the knock sensor's raw samples come from (the ADC/DSP feeding 0xA2430).
+  - Find the edges of the 0xFFFF2A04 band index.
+  - Find the anchor for 0xFFFF09B4 and DAM 0xFFFF0E90.
